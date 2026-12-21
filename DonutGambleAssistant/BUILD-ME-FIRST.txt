@@ -1,0 +1,16 @@
+EASIEST BUILD OPTION (GitHub Actions)
+
+This project is SOURCE CODE, not an installable mod JAR yet.
+
+1. Sign in to GitHub and create a new empty repository.
+2. Upload the CONTENTS of this folder to the repository (keep the .github folder).
+3. Open the repository's Actions tab.
+4. Select "Build Donut Gamble Assistant" on the left.
+5. Click "Run workflow" and confirm.
+6. Wait for the build to finish. If it succeeds, open the run and download the artifact named:
+   donut-gamble-assistant-1.0.0
+7. Extract the downloaded artifact ZIP. Put the .jar inside your Modrinth instance's mods folder.
+
+Use Minecraft 26.3 with Fabric Loader. The mod is client-side and only tracks local UI/results; it cannot control Donut SMP's server-side gambling outcome.
+
+If the build fails, send the red error log from the Actions run. The source may need API adjustments for the exact Minecraft/Fabric 26.3 mappings.

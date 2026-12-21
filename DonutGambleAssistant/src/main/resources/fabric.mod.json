@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "donut_gamble_assistant",
+  "version": "${version}",
+  "name": "Donut Gamble Assistant",
+  "description": "A client-side Donut SMP gamble tracker and private simulation tool.",
+  "authors": ["Local project"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.donutgamble.DonutGambleClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
